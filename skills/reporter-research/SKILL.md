@@ -1,5 +1,5 @@
 ---
-name: Reporter Research
+name: reporter-research
 type: skill
 category: media-relations
 description: Write or update one reporter file on one named journalist, a wiser Bio Sketch with this plugin's journalist extension, from their professional public record and the owning root's media database where it has one
@@ -16,13 +16,13 @@ The file is a Bio Sketch with this plugin's journalist extension applied. It is 
 
 Not when the work is a pitch, a choice of whom to pitch, a judgment of a pitch, a sign-in, or a send.
 
-Stands alone: no expert in this plugin owns it, because its dominant failure is a claim resting on nothing, which is the lens of `experts/Research Expert/` in `wiser`, and an expert in another plugin cannot own a skill here. That gate runs inside `skills/Bio Sketch/` in `wiser`.
+Stands alone: no expert in this plugin owns it, because its dominant failure is a claim resting on nothing, which is the lens of `experts/Research Expert/` in `wiser`, and an expert in another plugin cannot own a skill here. That gate runs inside `skills/bio-sketch/` in `wiser`.
 
 Classifier seam: none.
 
 ## Objective
 
-One reporter file matching `skills/Bio Sketch/sketch-format.md` in `wiser`, with `journalist.md` applied, in the resolved home, or no file and a report of why. Verified against Success.
+One reporter file matching `skills/bio-sketch/sketch-format.md` in `wiser`, with `journalist.md` applied, in the resolved home, or no file and a report of why. Verified against Success.
 
 ## Inputs
 
@@ -88,7 +88,7 @@ Read any file the requester handed, and any file in a declared home whose file n
 
 ### What is handed to Bio Sketch?
 
-Run `skills/Bio Sketch/` in `wiser` by name. Hand it what its Inputs declare. Do not reach inside its steps or present its output as this skill's findings.
+Run `skills/bio-sketch/` in `wiser` by name. Hand it what its Inputs declare. Do not reach inside its steps or present its output as this skill's findings.
 
 Where this run declared the home, the request names that directory and the folder whose `AGENTS.md` now declares it. Otherwise it names none.
 

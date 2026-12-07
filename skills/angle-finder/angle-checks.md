@@ -4,7 +4,7 @@
 
 Use when Angle Finder runs these checks, in a second context, on every angle package it returns, before the package is presented to the person. The second context is handed this file and the three inputs and nothing else. It returns `pass`, meaning nothing in these checks stops the package, or `stop`, with the findings the stop rests on.
 
-Angle Finder works each stop: it goes back to the material or to `skills/Build Concepts/` in `wiser`, checks a hook through `skills/External Research/` in `wiser`, or puts the stop to the person where only they can clear it.
+Angle Finder works each stop: it goes back to the material or to `skills/build-concepts/` in `wiser`, checks a hook through `skills/external-research/` in `wiser`, or puts the stop to the person where only they can clear it.
 
 The checks are procedure over the handed record. They are not a persona and not a lens.
 
@@ -74,11 +74,11 @@ Use each form the package carries. An unstated source or date is named as unstat
 
 **Whether it is a story worth pitching, and by which route.** An exclusive, an embargo, commentary on someone else's story, or a no-ask contact is an earned-media strategy choice. No primitive in this plugin fills that gap. Never judge it inside a check, and do not put it in a finding or a note.
 
-**Which journalists.** That is `skills/Media List/`.
+**Which journalists.** That is `skills/media-list/`.
 
-**The medium's needs.** A person and a picture for television, and other medium requirements, belong to `skills/Pitch/` and its medium files.
+**The medium's needs.** A person and a picture for television, and other medium requirements, belong to `skills/pitch/` and its medium files.
 
-**Prose, terms and the desk read.** Those belong to `skills/Pitch/`, `skills/Content Author/` in `wiser` and `experts/Ghost Writer/` in `wiser`.
+**Prose, terms and the desk read.** Those belong to `skills/pitch/`, `skills/content-author/` in `wiser` and `experts/Ghost Writer/` in `wiser`.
 
 **Contested choices.** How long before a moment to pitch, the day or the hour, and whether to call. Sources disagree on each. None is a stop. Where a result mentions one, say the sources disagree and leave the choice with the person. Never stop a package for its timing, its news value, or the absence of a hook alone.
 

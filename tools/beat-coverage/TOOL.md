@@ -53,7 +53,7 @@ Options other than `--exclude` may be given only once. No command accepts `--ins
 Visible `.md` files immediately inside `--dir`, in file-name order. Excluded files and subdirectories are not read. A link is resolved before reading; it must remain within the input directory and resolve to a visible Markdown file. Exclusion checks both the listed name and the resolved name.
 
 - Older reporter files: numbered or bulleted items under headings starting `Compelling work` or `Most recent`, with their continuation lines.
-- Bio Sketch files identified by `schema: bio-sketch` or the `Bio sketch:` title: bullets under `Record`, and `Item:` bullets under any other heading. Role, beat, outlet, and assessment statements are not coverage items. The base format is `skills/Bio Sketch/sketch-format.md` in `wiser`; the journalist extension is `skills/Reporter Research/journalist.md` in this plugin.
+- Bio Sketch files identified by `schema: bio-sketch` or the `Bio sketch:` title: bullets under `Record`, and `Item:` bullets under any other heading. Role, beat, outlet, and assessment statements are not coverage items. The base format is `skills/bio-sketch/sketch-format.md` in `wiser`; the journalist extension is `skills/reporter-research/journalist.md` in this plugin.
 
 Headings end the preceding item. Empty `Not available:` records and fenced code blocks are ignored; a fence closes only on a line of the same character at least as long as its opening. Duplicate recorded items stay separate; no source is opened or deduplicated.
 

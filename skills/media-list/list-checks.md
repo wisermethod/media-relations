@@ -4,7 +4,7 @@
 
 Media List runs these checks in a second context before presenting every proposed list: once per pick with its reporter file alone, and once for the whole list. That context gets this file and the run's inputs only. It returns `pass`, meaning nothing in these checks stops it, or `stop`, with its findings.
 
-Media List works each stop: it refreshes or converts a file through `skills/Reporter Research/`, drops a pick, or puts the stop to the person where only they can clear it.
+Media List works each stop: it refreshes or converts a file through `skills/reporter-research/`, drops a pick, or puts the stop to the person where only they can clear it.
 
 These are procedure over the handed record, not a persona or a lens.
 
@@ -28,11 +28,11 @@ Read identity, in-force role, beat, audience, formats, published work, preferenc
 
 Is the file this person's Bio Sketch with the journalist extension?
 
-- Identity is missing or differs from `<pick>`. Stop. Change: obtain this person's file through `skills/Reporter Research/`.
+- Identity is missing or differs from `<pick>`. Stop. Change: obtain this person's file through `skills/reporter-research/`.
 - It has `schema: bio-sketch`, an `extensions` entry for `journalist`, and these base headings in order, each with at least one line: Identity; The ask; Role; Standing and fit; Record; Routes; Assessment (subheadings What they care about, What motivates a yes, What never to do); Supplied records; Open gaps. The shape passes.
 - Another shape states the contact is not to be pitched. Flag holds that finding, not Shape. Read it as it stands.
 - `<pick>` states the person declined conversion. The shape passes with a note naming it; read by concept.
-- Any other shape without that decline. Stop. Change: convert through `skills/Reporter Research/` after the person agrees.
+- Any other shape without that decline. Stop. Change: convert through `skills/reporter-research/` after the person agrees.
 
 ### Flag
 
@@ -55,8 +55,8 @@ Are the outlet's still-publishes field, in-force role and in-force beat current 
 A current field is stated, resolved, dated on or before `<as_of>` and within the file's `staleness_days`, otherwise the extension's 30 days. Resolved means no values that cannot be ordered. The role and beat also pass where a dated piece by this journalist at this outlet, on this beat for the beat, is on or before `<as_of>` and within the threshold. Work at another outlet, `status` and `last_verified` never refresh these fields.
 
 - A dated departure from the beat or outlet, or outlet closure, on or before `<as_of>`, with no later dated statement of return to that role there by `<as_of>`. Unordered or conflicting departure and return is the next bullet. Otherwise stop. A later byline or listing never supersedes a departure. Change: drop the pick.
-- Departure and return cannot be ordered, or conflict on one date. Stop. Change: refresh through `skills/Reporter Research/`.
-- A field is stale with no work keeping it current, future-dated, missing or unresolved. Stop. Name the field and which failure. Change: refresh through `skills/Reporter Research/`. A declined shape conversion is never permission to refresh against that decline; put the missing currency to the person.
+- Departure and return cannot be ordered, or conflict on one date. Stop. Change: refresh through `skills/reporter-research/`.
+- A field is stale with no work keeping it current, future-dated, missing or unresolved. Stop. Name the field and which failure. Change: refresh through `skills/reporter-research/`. A declined shape conversion is never permission to refresh against that decline; put the missing currency to the person.
 - All three are current. The check passes.
 
 ### Fit
@@ -65,8 +65,8 @@ Does the angle's story and offer sit inside the beat, the audience, the role, an
 
 Coverage means published work the file records. An interview, a source, or a comment fits any journalist whose file shows their own reported work, and needs no statement of policy. Do not invent a requirement the file does not show and the offer does not need. Judge fit on what the file shows: a file that shows the beat and no statement of the audience is judged on the beat, and the missing statement is a note, not a stop.
 
-- The file shows no beat: neither a statement of the role that names what they cover, nor their own published work that shows it. Stop. The absence is the finding. Do not supply the fact. Change: refresh through `skills/Reporter Research/`.
-- The angle offers a contributed piece or a byline, and the file does not show whether this desk runs one. A byline to a freelancer the file shows is the next bullet. Otherwise stop. Change: refresh through `skills/Reporter Research/`.
+- The file shows no beat: neither a statement of the role that names what they cover, nor their own published work that shows it. Stop. The absence is the finding. Do not supply the fact. Change: refresh through `skills/reporter-research/`.
+- The angle offers a contributed piece or a byline, and the file does not show whether this desk runs one. A byline to a freelancer the file shows is the next bullet. Otherwise stop. Change: refresh through `skills/reporter-research/`.
 - Off the beat the file shows, for an audience other than the one the file shows, a kind of story the file shows they do not take, a repeat of coverage the file records, or a format this desk does not take. That format is a contributed piece or a byline where the file shows this desk runs none, or a byline to a freelancer. Stop for each. Change: drop the pick.
 - A stated preference the file records, and the angle breaks it. Stop. Quote its source, its hedge, and its date where the file gives one. Do not supply a date. Change: drop the pick.
 
@@ -74,7 +74,7 @@ Coverage means published work the file records. An interview, a source, or a com
 
 Is every stated reason held by the file, with at least one cited dated piece by this journalist at this outlet?
 
-- A reason is unsupported, a cited piece is absent, no dated piece is cited, or the only stated reason is outlet size, rank, prestige or reach. Stop. Change: state the fit from dated work the file holds, or drop the pick; missing work needs a refresh through `skills/Reporter Research/`.
+- A reason is unsupported, a cited piece is absent, no dated piece is cited, or the only stated reason is outlet size, rank, prestige or reach. Stop. Change: state the fit from dated work the file holds, or drop the pick; missing work needs a refresh through `skills/reporter-research/`.
 - Every reason is held and a dated piece is cited. The check passes.
 
 An answer-engine citation claim needs evidence in the file. Fame or past coverage alone shows none: Muck Rack's What is AI Reading? study found sources differ by brand and query.
@@ -93,9 +93,9 @@ Five to ten per angle is the default: Michael Smart and Muck Rack advise concent
 
 **Whether to pitch anyone.** That is the earned-media strategy gap. Never judge it inside a check or put it in a finding or note.
 
-**The angle.** That is `skills/Angle Finder/`'s checks.
+**The angle.** That is `skills/angle-finder/`'s checks.
 
-**The pitch, terms and desk read.** Those are `skills/Pitch/`.
+**The pitch, terms and desk read.** Those are `skills/pitch/`.
 
 **The root's media database.** These checks never read it.
 

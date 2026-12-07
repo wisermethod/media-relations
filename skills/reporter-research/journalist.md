@@ -6,7 +6,7 @@ Prefix: journalist_
 Staleness: 30 days
 Declared for: a person whose ask is earned media coverage by a journalist, editor, producer or host.
 
-This extends `skills/Bio Sketch/sketch-format.md` in `wiser`. Its Lines and Figures apply throughout. Its Supplied records governs database values: they fill no line under these headings and stay `Supplied:` lines. Identity, Role, Standing and fit, Record, Routes, Assessment and Supplied records remain the base's.
+This extends `skills/bio-sketch/sketch-format.md` in `wiser`. Its Lines and Figures apply throughout. Its Supplied records governs database values: they fill no line under these headings and stay `Supplied:` lines. Identity, Role, Standing and fit, Record, Routes, Assessment and Supplied records remain the base's.
 
 ## Headings
 

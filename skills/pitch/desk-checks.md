@@ -2,9 +2,9 @@
 
 ## What the file is and who runs it
 
-Use when the Pitch skill runs these checks, in a second context, on every draft and every follow-up that `skills/Content Author/` in `wiser` returns, before the draft is presented to the person who will send it. The second context is handed this file and the four inputs and nothing else. It returns `pass`, meaning nothing in these checks stops the draft, or `stop`, meaning the draft is not sent as it stands, with the findings the stop rests on.
+Use when the Pitch skill runs these checks, in a second context, on every draft and every follow-up that `skills/content-author/` in `wiser` returns, before the draft is presented to the person who will send it. The second context is handed this file and the four inputs and nothing else. It returns `pass`, meaning nothing in these checks stops the draft, or `stop`, meaning the draft is not sent as it stands, with the findings the stop rests on.
 
-Pitch works each stop: it takes the change back to `skills/Content Author/` in `wiser`, refreshes the reporter file through `skills/Reporter Research/`, or puts the stop to the person where only they can clear it.
+Pitch works each stop: it takes the change back to `skills/content-author/` in `wiser`, refreshes the reporter file through `skills/reporter-research/`, or puts the stop to the person where only they can clear it.
 
 The checks are steps a sound pitch follows, read against the receiving journalist's reporter file and what has been agreed with that journalist. They are not a persona and not a lens.
 
@@ -16,7 +16,7 @@ Which input is missing? Any of the four not handed, or an `<agreed>` that neithe
 
 ## The checks
 
-Seven, in the order of the desk's reason: fit, currency, terms, standing, story first, sales ask, trust. Each asks one question. A bullet is a stop only where it says stop. No stop in a check: that check passes. Refresh means refresh the reporter file through `skills/Reporter Research/` before sending.
+Seven, in the order of the desk's reason: fit, currency, terms, standing, story first, sales ask, trust. Each asks one question. A bullet is a stop only where it says stop. No stop in a check: that check passes. Refresh means refresh the reporter file through `skills/reporter-research/` before sending.
 
 ### Fit
 
@@ -83,11 +83,11 @@ What would the journalist do on reading the draft? Judge by that, from the draft
 
 ## What the checks do not judge
 
-**Why now.** Whether the draft gives a desk a reason to run it now is a format check of `skills/Content Author/` in `wiser`, through its media pitch format, which names a missing one to the person rather than stopping the draft. Sources disagree on how much a pitch needs one, and a pitch can carry none. Never stop a draft for its timing, its news value, or the absence of a hook.
+**Why now.** Whether the draft gives a desk a reason to run it now is a format check of `skills/content-author/` in `wiser`, through its media pitch format, which names a missing one to the person rather than stopping the draft. Sources disagree on how much a pitch needs one, and a pitch can carry none. Never stop a draft for its timing, its news value, or the absence of a hook.
 
 **Whether it is a story worth pitching, and to whom.** No primitive in this plugin judges that. That is the earned-media strategy gap. Never judge it inside a check, and do not put it in a finding or a note.
 
-**Prose, voice, sourcing, and claims.** `experts/Ghost Writer/` in `wiser` judges those through `skills/Content Author/` in `wiser` before these checks run. Do not raise word choice, rhythm, a claim's support, or any of that expert's tells, and do not restate its verdict.
+**Prose, voice, sourcing, and claims.** `experts/Ghost Writer/` in `wiser` judges those through `skills/content-author/` in `wiser` before these checks run. Do not raise word choice, rhythm, a claim's support, or any of that expert's tells, and do not restate its verdict.
 
 **Contested choices.** Length, subject-line length, how many follow-ups and how far apart, opening with a single compliment, the day or the time, a phone call, attachments, and the word exclusive in a subject line with no exclusive offered. Sources disagree on each. None is a stop. Cite no number and no house rule, except a stated preference the file records and the draft breaks, which is a fit stop. Where a result mentions one, say the sources disagree and leave the choice with the person.
 
@@ -109,4 +109,4 @@ State `pass` or `stop`, then the findings, then any notes on a pass. `pass` only
 
 Each finding carries the check's name, one of `fit`, `currency`, `terms`, `standing`, `story first`, `sales ask`, `trust`; the location in the draft; the evidence, the draft's words, or the file's words with their date and any hedge, or the fact that is missing; and the change, the minimal move, the instruction not to send to this journalist, or refresh.
 
-Name an open crisis-judgment gap with the result, and on a pass say it covers these checks only. Nothing is drafted, rewritten, or sent. A change names the move. `skills/Content Author/` in `wiser` writes it.
+Name an open crisis-judgment gap with the result, and on a pass say it covers these checks only. Nothing is drafted, rewritten, or sent. A change names the move. `skills/content-author/` in `wiser` writes it.
